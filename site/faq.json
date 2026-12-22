@@ -1,0 +1,8 @@
+[
+  ["What are agent skills?", "An agent skill is a folder with a SKILL.md file: a short description that says when it applies, and instructions for doing one kind of task well. A coding agent reads the description, and loads the full instructions only when your task matches."],
+  ["Which tools can use these skills?", "Any agent that supports the open Agent Skills format, including Claude Code, Codex, Cursor and GitHub Copilot. The files are plain Markdown, so you can also paste one into any assistant."],
+  ["Should I install all 410 skills?", "No. Install the category or the single skills you need. Every installed skill adds its description to the agent's context, so a smaller set is faster and is chosen more accurately."],
+  ["Are the skills free for commercial work?", "Yes. Everything is open source under the MIT license, for personal, client and commercial projects."],
+  ["Are these skills safe to run?", "Each skill is a readable text file, and any script it includes sits next to it. Skills tell the agent to ask before it changes production data, sends messages or deploys. Read a skill before you install it, as you would with any code."],
+  ["How are the skills checked?", "Automatic checks run on every change: format, links, code syntax for PHP, JavaScript, JSON and Bash, and overlap between skills. Corrections from working developers are welcome as issues or pull requests."]
+]
