@@ -1,0 +1,100 @@
+{
+  "name": "web-dev-skills",
+  "description": "410 skills for web developers: Laravel, PHP, WordPress, WooCommerce, Shopify, front end, security, servers and SEO.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "laravel",
+      "source": "./plugins/laravel",
+      "description": "Build, review, speed up and ship Laravel 12 and 13 applications. 55 skills.",
+      "category": "development"
+    },
+    {
+      "name": "php",
+      "source": "./plugins/php",
+      "description": "Modern, safe and testable PHP 8 code. 25 skills.",
+      "category": "development"
+    },
+    {
+      "name": "database",
+      "source": "./plugins/database",
+      "description": "MySQL and SQL design, speed and recovery. 25 skills.",
+      "category": "development"
+    },
+    {
+      "name": "wordpress",
+      "source": "./plugins/wordpress",
+      "description": "Themes, plugins, blocks, speed and repair. 35 skills.",
+      "category": "development"
+    },
+    {
+      "name": "woocommerce",
+      "source": "./plugins/woocommerce",
+      "description": "Stores, checkout, orders and extensions. 25 skills.",
+      "category": "development"
+    },
+    {
+      "name": "shopify",
+      "source": "./plugins/shopify",
+      "description": "Themes, Liquid, apps and store operations. 35 skills.",
+      "category": "development"
+    },
+    {
+      "name": "css-ui",
+      "source": "./plugins/css-ui",
+      "description": "Layout, components, accessibility and design polish. 30 skills.",
+      "category": "development"
+    },
+    {
+      "name": "javascript",
+      "source": "./plugins/javascript",
+      "description": "Browser and Node code that holds up. 30 skills.",
+      "category": "development"
+    },
+    {
+      "name": "api",
+      "source": "./plugins/api",
+      "description": "Design APIs and connect to outside services. 20 skills.",
+      "category": "development"
+    },
+    {
+      "name": "security",
+      "source": "./plugins/security",
+      "description": "Defensive review and hardening of your own applications. 20 skills.",
+      "category": "development"
+    },
+    {
+      "name": "devops",
+      "source": "./plugins/devops",
+      "description": "cPanel, Linux, Nginx, Docker, Git and CI. 35 skills.",
+      "category": "development"
+    },
+    {
+      "name": "seo-performance",
+      "source": "./plugins/seo-performance",
+      "description": "Technical SEO, Core Web Vitals and measurement. 25 skills.",
+      "category": "development"
+    },
+    {
+      "name": "quality",
+      "source": "./plugins/quality",
+      "description": "Debugging, tests, review and documentation. 15 skills.",
+      "category": "development"
+    },
+    {
+      "name": "pakistan",
+      "source": "./plugins/pakistan",
+      "description": "Local payments, formats, language and delivery. 20 skills.",
+      "category": "development"
+    },
+    {
+      "name": "freelance",
+      "source": "./plugins/freelance",
+      "description": "Scope, price, communicate and deliver. 15 skills.",
+      "category": "development"
+    }
+  ]
+}

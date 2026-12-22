@@ -1,0 +1,12 @@
+{
+  "name": "laravel",
+  "version": "1.0.0",
+  "description": "Build, review, speed up and ship Laravel 12 and 13 applications. 55 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://github.com/asimcreative/web-dev-skills/blob/main/docs/laravel.md",
+  "repository": "https://github.com/asimcreative/web-dev-skills",
+  "license": "MIT"
+}

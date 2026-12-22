@@ -1,0 +1,12 @@
+{
+  "name": "freelance",
+  "version": "1.0.0",
+  "description": "Scope, price, communicate and deliver. 15 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://github.com/asimcreative/web-dev-skills/blob/main/docs/freelance.md",
+  "repository": "https://github.com/asimcreative/web-dev-skills",
+  "license": "MIT"
+}

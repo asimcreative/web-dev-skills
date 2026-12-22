@@ -1,0 +1,12 @@
+{
+  "name": "woocommerce",
+  "version": "1.0.0",
+  "description": "Stores, checkout, orders and extensions. 25 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://github.com/asimcreative/web-dev-skills/blob/main/docs/woocommerce.md",
+  "repository": "https://github.com/asimcreative/web-dev-skills",
+  "license": "MIT"
+}

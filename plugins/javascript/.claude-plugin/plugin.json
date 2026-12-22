@@ -1,0 +1,12 @@
+{
+  "name": "javascript",
+  "version": "1.0.0",
+  "description": "Browser and Node code that holds up. 30 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://github.com/asimcreative/web-dev-skills/blob/main/docs/javascript.md",
+  "repository": "https://github.com/asimcreative/web-dev-skills",
+  "license": "MIT"
+}

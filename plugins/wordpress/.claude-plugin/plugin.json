@@ -1,0 +1,12 @@
+{
+  "name": "wordpress",
+  "version": "1.0.0",
+  "description": "Themes, plugins, blocks, speed and repair. 35 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://github.com/asimcreative/web-dev-skills/blob/main/docs/wordpress.md",
+  "repository": "https://github.com/asimcreative/web-dev-skills",
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "pakistan",
+  "version": "1.0.0",
+  "description": "Local payments, formats, language and delivery. 20 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://github.com/asimcreative/web-dev-skills/blob/main/docs/pakistan.md",
+  "repository": "https://github.com/asimcreative/web-dev-skills",
+  "license": "MIT"
+}

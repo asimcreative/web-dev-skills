@@ -1,0 +1,12 @@
+{
+  "name": "php",
+  "version": "1.0.0",
+  "description": "Modern, safe and testable PHP 8 code. 25 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://github.com/asimcreative/web-dev-skills/blob/main/docs/php.md",
+  "repository": "https://github.com/asimcreative/web-dev-skills",
+  "license": "MIT"
+}
