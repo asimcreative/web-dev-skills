@@ -1,0 +1,21 @@
+{
+  "name": "web-dev-skills",
+  "version": "1.0.0",
+  "private": true,
+  "description": "410 agent skills for web developers",
+  "type": "module",
+  "license": "MIT",
+  "author": "Muhammad Asim Saleem (https://www.asimsaleem.dev)",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs --complete",
+    "test": "node scripts/validate.mjs --complete && node scripts/build.mjs --check",
+    "site": "node scripts/site.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "marked": "^18.4.2"
+  }
+}

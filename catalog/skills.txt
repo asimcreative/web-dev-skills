@@ -1,0 +1,425 @@
+# laravel | Laravel | Build, review, speed up and ship Laravel 12 and 13 applications
+laravel-code-review | review a Laravel diff or module for real defects, ranked by impact
+laravel-slow-query-fix | find and fix N+1, missing eager loads and heavy Eloquent queries, with measured proof
+laravel-safe-migrations | schema changes on live tables without downtime or data loss
+laravel-upgrade | move an app between major versions step by step
+laravel-auth-setup | choose and set up login: starter kits, Fortify, session vs token
+laravel-policy-authorization | gates, policies and closing insecure direct object references
+laravel-roles-permissions | role and permission model design, with or without a package
+laravel-form-requests | validation rules, authorization and messages in Form Requests
+laravel-api-resources | JSON shape with API resources, conditional fields and pagination
+laravel-sanctum-api | token and SPA cookie auth with Sanctum, abilities and expiry
+laravel-queued-jobs | design jobs that are safe to retry, time out and run twice
+laravel-failed-jobs-triage | diagnose failed, stuck or duplicated queue jobs in production
+laravel-task-scheduler | scheduled tasks: overlaps, time zones, monitoring and cron entry
+laravel-caching | cache keys, invalidation, stampedes and what not to cache
+laravel-file-uploads | validated, private and streamed uploads on local or S3 disks
+laravel-multi-tenancy | tenant isolation in a shared database, and tests that prove it
+laravel-action-classes | move business logic out of controllers into small actions
+laravel-events-listeners | when events help, queued listeners and after-commit dispatch
+laravel-notifications | multi-channel notifications, preferences and throttling
+laravel-mail-delivery | mail that arrives: transport, queues, previews and failures
+laravel-blade-components | reusable Blade components, slots, props and attribute merging
+laravel-livewire-component | Livewire components with validation, loading states and safe properties
+laravel-inertia-page | Inertia pages, shared props, partial reloads and forms
+laravel-filament-resource | Filament admin resources, tables, forms and access rules
+laravel-pest-feature-tests | feature tests in Pest or PHPUnit for real user flows
+laravel-model-factories | factories, states and relations that keep tests readable
+laravel-http-client | call third-party APIs with timeouts, retries and fakes
+laravel-webhook-receiver | signed, idempotent and fast webhook endpoints
+laravel-cashier-billing | subscriptions with Cashier: plans, trials, webhooks and proration
+laravel-pdf-documents | invoices and reports as PDF, fonts and page breaks included
+laravel-excel-import | large CSV and Excel imports with row errors and restarts
+laravel-search | choose and build search: LIKE, full-text or Scout
+laravel-filter-sort-lists | safe filterable, sortable and paginated index pages
+laravel-eloquent-relationships | pick and define the right relationship, pivots and polymorphs
+laravel-query-scopes-builders | reusable scopes and custom query builders
+laravel-attribute-casts | casts, value objects and accessors for money, dates and JSON
+laravel-status-workflow | order or approval states with enums and guarded transitions
+laravel-audit-log | record who changed what, without leaking private data
+laravel-soft-delete-archive | soft deletes, unique indexes, pruning and restore
+laravel-package-development | build and test a reusable package with Testbench
+laravel-artisan-command | custom commands with options, progress, dry run and exit codes
+laravel-error-handling | exception rendering, reporting and useful error pages
+laravel-logging | structured logs, context, channels and redaction
+laravel-rate-limiting | limiters for login, API and expensive actions
+laravel-localization | translated apps, plural rules, dates and right-to-left layouts
+laravel-config-env | correct env and config use, and bugs caused by config caching
+laravel-production-readiness | pre-launch check of an app: caches, workers, debug, backups
+laravel-octane-readiness | find state leaks before running under Octane
+laravel-reverb-realtime | live updates with broadcasting, Reverb and private channels
+laravel-static-analysis | add Larastan and Pint to an old codebase with a baseline
+laravel-legacy-refactor | improve an untested old Laravel module in safe steps
+laravel-demo-data-seeding | realistic seeders for demos that never touch production
+laravel-transactions-locking | race conditions, transactions, deadlocks and row locks
+laravel-idempotent-checkout | stop double orders and double charges on retry
+laravel-dashboard-reports | dashboard totals and reports that stay fast and correct
+# php | PHP | Modern, safe and testable PHP 8 code
+php-version-upgrade | move code from PHP 7 or 8.x to a newer version
+php-legacy-to-modern | turn include-based scripts into structured code gradually
+php-strict-types-adoption | add types to old code without breaking callers
+php-enums-readonly | enums, readonly and constructor promotion where they fit
+php-pdo-queries | prepared statements, transactions and error modes with PDO
+php-dependency-injection | constructor injection and a small container without a framework
+php-composer-packages | constraints, conflicts, lock file and security audit
+php-composer-library-release | prepare a library for Packagist with semver
+php-phpunit-tests | useful unit tests, data providers and test doubles
+php-phpstan-setup | add static analysis and raise the level gradually
+php-exceptions-design | exception types, wrapping and where to catch
+php-date-time-zones | time zones, DST and storing dates correctly
+php-money-calculations | money without float errors, rounding and splitting
+php-unicode-strings | mbstring, normalization, slugs and Urdu or Arabic text
+php-regex-patterns | write, test and speed up PCRE patterns
+php-file-handling | large files, locks, temp files and safe paths
+php-csv-processing | read and write CSV with encodings, delimiters and injection safety
+php-image-processing | resize, crop, orient and convert images with GD or Imagick
+php-curl-requests | raw cURL with timeouts, TLS checks and error handling
+php-sessions-cookies | session settings, cookie flags and login lifetime
+php-memory-profiling | find memory leaks and slow code with real measurements
+php-opcache-fpm-tuning | OPcache, JIT and FPM pool sizing from numbers
+php-error-debugging | trace white screens, 500s and warnings to the cause
+php-cli-scripts | command line scripts with arguments, signals and exit codes
+php-attributes-reflection | attributes and reflection for small framework features
+# database | Database | MySQL and SQL design, speed and recovery
+mysql-schema-design | tables, keys, types and constraints from requirements
+mysql-index-design | choose composite and covering indexes from real queries
+mysql-explain-reader | read EXPLAIN and EXPLAIN ANALYZE and act on it
+mysql-slow-log-triage | rank queries by total cost and fix the top ones
+mysql-online-ddl | alter large tables without locking the site
+mysql-deadlock-analysis | read the deadlock report and remove the cause
+mysql-backup-restore | backups that are proven by a restore drill
+mysql-point-in-time-recovery | recover to just before a mistake with binary logs
+mysql-charset-utf8mb4 | fix mojibake and convert to utf8mb4 safely
+mysql-replication-basics | replicas, lag and reading your own writes
+mysql-users-privileges | least privilege accounts and safe remote access
+mysql-config-tuning | size buffer pool and connections from measurements
+mysql-duplicate-cleanup | find, merge and prevent duplicate rows
+mysql-large-delete-archive | delete or archive millions of rows in batches
+mysql-window-functions | rankings, running totals and gaps with window functions
+mysql-recursive-cte | trees, categories and date series with recursive CTEs
+mysql-json-columns | when JSON fits, and indexing it with generated columns
+mysql-fulltext-search | full-text indexes, modes and word length limits
+mysql-report-queries | correct aggregates without join fan-out
+mysql-pagination | keyset pagination instead of deep OFFSET
+mysql-data-anonymize | make a production copy safe for development
+mysql-to-postgres | plan and check a MySQL to PostgreSQL move
+sqlite-in-production | WAL, locking, backups and when to leave SQLite
+redis-data-patterns | keys, expiry, locks and queues with Redis
+database-access-audit | find who and what can read sensitive tables
+# wordpress | WordPress | Themes, plugins, blocks, speed and repair
+wordpress-plugin-scaffold | start a clean plugin with hooks, headers and uninstall
+wordpress-plugin-review | review a plugin for security, speed and conflicts
+wordpress-plugin-directory-submit | prepare a plugin for WordPress.org review
+wordpress-block-development | custom blocks with block.json, edit and render
+wordpress-dynamic-blocks | server rendered blocks with safe attributes
+wordpress-interactivity-api | front-end interaction with the Interactivity API
+wordpress-block-theme | block themes with templates, parts and theme.json
+wordpress-theme-json | colors, type and spacing settings in theme.json
+wordpress-block-patterns | reusable patterns and synced pattern choices
+wordpress-classic-theme-fix | repair and modernize an old PHP theme
+wordpress-child-theme | customize a theme so updates do not erase work
+wordpress-custom-post-types | post types, taxonomies, rewrites and capabilities
+wordpress-meta-custom-fields | registered meta, meta boxes and storage choices
+wordpress-settings-page | admin settings with the Settings API
+wordpress-rest-endpoint | REST routes with permission checks and schemas
+wordpress-ajax-forms | front-end forms with nonces, validation and spam control
+wordpress-wp-query | correct and fast WP_Query, pagination and pre_get_posts
+wordpress-custom-tables | when to add tables, dbDelta and versioned upgrades
+wordpress-escape-sanitize | escaping, sanitizing and nonces in the right places
+wordpress-capabilities-roles | roles and capability checks that actually protect
+wordpress-cron-jobs | WP-Cron limits, real cron and Action Scheduler
+wordpress-object-cache | transients, persistent cache and invalidation
+wordpress-speed-audit | find what makes a site slow and fix in order
+wordpress-autoload-options | clean oversized autoloaded options
+wordpress-database-cleanup | revisions, orphans and transients removed safely
+wordpress-hacked-site-recovery | contain, clean and close the entry point
+wordpress-hardening-checklist | sensible protection without lockouts
+wordpress-white-screen-debug | critical errors, conflicts and recovery mode
+wordpress-migration | move host or domain with serialized data intact
+wordpress-staging-workflow | staging, content drift and safe deploys
+wordpress-multisite | decide on, set up and maintain a network
+wordpress-wp-cli | bulk work and maintenance with WP-CLI
+wordpress-translation-ready | translation functions, text domains and JS strings
+wordpress-plugin-tests | PHPUnit and wp-env tests for plugins
+wordpress-elementor-widget | custom Elementor widgets with controls and clean output
+# woocommerce | WooCommerce | Stores, checkout, orders and extensions
+woocommerce-extension-scaffold | an extension that declares HPOS and blocks support
+woocommerce-hpos-migration | move custom code and data to order tables
+woocommerce-checkout-fields | add, change and validate fields in both checkouts
+woocommerce-checkout-blocks | extend the block checkout with its own APIs
+woocommerce-payment-gateway | build a payment gateway with refunds and callbacks
+woocommerce-shipping-method | custom shipping rates by zone, weight or city
+woocommerce-order-statuses | custom statuses, transitions and emails
+woocommerce-email-customization | order emails that render well and get delivered
+woocommerce-product-data-tabs | extra product fields, tabs and storage
+woocommerce-variable-products | variations, swatches, prices and speed
+woocommerce-cart-rules | fees, discounts, minimums and quantity rules
+woocommerce-coupon-logic | coupon types, limits and stacking problems
+woocommerce-tax-setup | taxes, inclusive prices and rounding
+woocommerce-stock-management | holds, oversells, backorders and sync
+woocommerce-csv-import | bulk product import and updates without duplicates
+woocommerce-rest-api-sync | sync products and orders with another system
+woocommerce-webhooks | signed store webhooks, retries and disabled hooks
+woocommerce-performance | speed for cart, shop and checkout pages
+woocommerce-template-overrides | safe overrides and outdated template repair
+woocommerce-product-schema | valid product structured data without duplicates
+woocommerce-checkout-debug | find why customers cannot place orders
+woocommerce-cod-workflow | cash on delivery confirmation, fees and returns
+woocommerce-sales-reports | sales numbers that match payments and refunds
+woocommerce-subscriptions-choice | recurring payments: options, risks and build plan
+woocommerce-store-launch | pre-launch test of a complete store
+# shopify | Shopify | Themes, Liquid, apps and store operations
+shopify-theme-section | sections with schema, blocks and presets
+shopify-theme-blocks | nested theme blocks and reusable block design
+shopify-liquid-debug | trace wrong or empty Liquid output
+shopify-liquid-performance | reduce slow loops and render cost
+shopify-theme-speed | improve theme Core Web Vitals in order of impact
+shopify-theme-review | review a theme change before it goes live
+shopify-theme-cli-workflow | develop, share and deploy themes with the CLI and Git
+shopify-dawn-customize | change a base theme and still be able to update it
+shopify-json-templates | templates, alternates and assignments
+shopify-metafields | define, fill and show metafields
+shopify-metaobjects | structured content such as size guides and FAQs
+shopify-variant-picker | variant selection, sold-out states and URLs
+shopify-cart-drawer | cart drawer with the Ajax API and section rendering
+shopify-predictive-search | search suggestions that are fast and accessible
+shopify-collection-filters | storefront filtering, sorting and pagination
+shopify-product-media | product galleries, video, 3D and image sizes
+shopify-discount-functions | discount logic with Shopify Functions
+shopify-checkout-extensions | checkout UI extensions and what plans allow
+shopify-script-migration | replace retired checkout customizations
+shopify-app-scaffold | start an embedded app with sessions and billing in mind
+shopify-app-theme-extension | app blocks and embeds instead of theme edits
+shopify-admin-graphql | GraphQL queries, costs, throttling and errors
+shopify-bulk-operations | large exports and imports with bulk operations
+shopify-webhooks | verified, idempotent webhooks and privacy topics
+shopify-app-review-prep | get an app ready for App Store review
+shopify-product-csv | clean, check and import product CSV files
+shopify-store-migration | move a store from another platform with redirects
+shopify-seo-setup | titles, canonicals, duplicates and structured data
+shopify-structured-data | product and breadcrumb markup in Liquid
+shopify-markets-setup | countries, currencies, domains and languages
+shopify-translations-rtl | theme locale files and right-to-left styling
+shopify-tracking-pixels | web pixels, consent and duplicate events
+shopify-order-tagging-flow | automate order handling with Flow
+shopify-hydrogen-choice | theme or headless: decide with real criteria
+shopify-store-launch | complete launch check for a store
+# css-ui | HTML, CSS and UI | Layout, components, accessibility and design polish
+css-layout-debug | find why a layout overflows, collapses or misaligns
+css-grid-layouts | page and card layouts with grid and subgrid
+css-flexbox-patterns | flex sizing, wrapping and common traps
+css-container-queries | components that adapt to their container
+css-responsive-page | make a page work from 320 px to wide screens
+css-fluid-typography | readable type scales with clamp
+css-dark-mode | dark theme with tokens and no flash
+css-design-tokens | color, spacing and type tokens for a project
+css-cascade-specificity | layers, scope and removing important wars
+css-rtl-support | logical properties and right-to-left layouts
+css-animations | purposeful motion that is smooth and respects settings
+css-view-transitions | page and state transitions with fallbacks
+css-print-styles | invoices and reports that print correctly
+css-legacy-cleanup | find and remove unused or duplicated CSS
+css-modern-features | choose new CSS features by browser support
+tailwind-v4-migration | move a project from Tailwind 3 to 4
+tailwind-component-design | reusable Tailwind components without class chaos
+tailwind-theme-setup | brand theme, tokens and dark mode in Tailwind 4
+bootstrap-to-tailwind | replace Bootstrap page by page
+html-semantic-structure | headings, landmarks and correct elements
+html-accessible-forms | labels, errors, hints and autofill
+html-email-template | emails that work in Outlook and Gmail
+html-tables-responsive | data tables that stay readable on phones
+html-native-dialogs | dialog and popover without heavy scripts
+ui-accessibility-audit | keyboard, contrast and screen reader audit with fixes
+ui-navigation-menu | accessible desktop and mobile menus
+ui-empty-loading-error-states | the states teams forget to design
+ui-dashboard-layout | admin dashboards that people can scan
+ui-landing-page | landing pages with clear structure and honest copy
+ui-design-review | visual review of a page with specific fixes
+# javascript | JavaScript, React and Next.js | Browser and Node code that holds up
+javascript-debugging | reproduce, isolate and fix browser bugs
+javascript-async-errors | promises, races, cancellation and lost errors
+javascript-dom-components | small components without a framework
+javascript-event-delegation | events, listeners and leaks
+javascript-memory-leaks | find leaks with heap snapshots
+javascript-bundle-size | measure and shrink what users download
+javascript-module-migration | CommonJS to ES modules without breakage
+javascript-fetch-wrapper | a small dependable API client
+javascript-form-validation | client checks that match the server
+javascript-date-intl | dates, numbers and time zones with Intl
+javascript-web-storage | localStorage, IndexedDB and their limits
+javascript-service-worker | offline support and safe updates
+javascript-chrome-extension | Manifest V3 extensions with few permissions
+jquery-to-vanilla | remove jQuery in small steps
+typescript-migration | add TypeScript to a JavaScript project gradually
+typescript-type-design | types that make wrong states impossible
+typescript-runtime-validation | check outside data at the boundary
+react-component-review | review components for bugs and needless effects
+react-effects-cleanup | remove or fix useEffect problems
+react-state-design | choose where state should live
+react-performance | find and fix slow renders with the profiler
+react-forms | forms with actions, validation and pending states
+react-data-fetching | loading, caching and race-free fetching
+react-testing | tests by role and behavior
+nextjs-app-router-page | pages, layouts and server or client split
+nextjs-caching | understand and control caching by version
+nextjs-server-actions | mutations with auth, validation and revalidation
+nextjs-seo-metadata | metadata, sitemaps and share images
+nextjs-deploy-self-host | run Next.js on your own server
+node-api-service | a small Node service with shutdown and health checks
+# api | APIs and integrations | Design APIs and connect to outside services
+api-rest-design | resources, status codes and consistent responses
+api-openapi-spec | write and check an OpenAPI document
+api-versioning | change an API without breaking clients
+api-error-format | one error format clients can act on
+api-pagination-filtering | cursor pagination, filters and stable sorting
+api-idempotency-keys | safe retries for payments and orders
+api-authentication-choice | keys, tokens, OAuth or sessions
+api-oauth-login | OAuth and OpenID login with state and PKCE
+api-jwt-review | find common JWT mistakes
+api-rate-limit-client | respect limits with backoff and queues
+api-webhook-sender | send webhooks with signatures and retries
+api-integration-debug | find why a third-party call fails
+api-contract-tests | keep client and server in agreement
+api-graphql-schema | GraphQL schema design and query cost
+api-documentation | docs a new developer can use in minutes
+stripe-payments | Payment Intents, webhooks and refunds
+paypal-integration | orders, capture and webhook checks
+whatsapp-cloud-api | templates, sessions and webhooks
+google-sheets-sync | two-way sheet sync with quotas in mind
+email-api-delivery | transactional email APIs, bounces and suppression
+# security | Security | Defensive review and hardening of your own applications
+security-app-review | full defensive review of a web app you own
+security-sql-injection-fix | find and fix unsafe queries
+security-xss-fix | output encoding by context, and rich text
+security-csrf-protection | tokens, SameSite and API exceptions
+security-access-control-check | object and function level access tests
+security-file-upload | upload handling that cannot run code
+security-headers-csp | roll out headers and a content security policy
+security-secrets-leak | respond to a leaked key and prevent the next
+security-dependency-audit | judge and fix vulnerable packages
+security-password-storage | hashing, upgrades and reset flows
+security-login-protection | throttling, enumeration and session safety
+security-two-factor | TOTP, recovery codes and passkeys
+security-ssrf-protection | safe server-side fetching of user URLs
+security-session-hardening | cookies, rotation and logout everywhere
+security-logging-monitoring | log what matters and alert on it
+security-incident-response | first hours after a breach
+security-privacy-data-map | know, limit and delete personal data
+security-backup-ransomware | backups an attacker cannot erase
+security-threat-model | short threat model for a new feature
+security-client-report | explain findings to a non-technical owner
+# devops | Servers and deployment | cPanel, Linux, Nginx, Docker, Git and CI
+cpanel-laravel-deploy | deploy Laravel on shared hosting safely
+cpanel-node-app | run a Node app under cPanel
+cpanel-cron-setup | cron entries with the right PHP, paths and logs
+cpanel-email-dns | mailboxes with SPF, DKIM and DMARC
+cpanel-disk-cleanup | find what fills an account and clear it safely
+cpanel-account-migration | move an account with little downtime
+linux-server-setup | first hour on a new Ubuntu server
+linux-disk-full | recover from a full disk without losing data
+linux-high-load | find what is using CPU, memory or IO
+linux-permissions-fix | correct ownership and modes for web apps
+linux-systemd-service | run workers and apps under systemd
+linux-log-investigation | answer questions from server logs
+linux-ssh-hardening | keys, config and avoiding lockout
+linux-firewall-fail2ban | firewall rules and ban policies
+nginx-site-config | server blocks for PHP, Node and static sites
+nginx-502-504-debug | find the cause of gateway errors
+nginx-caching-compression | static caching, microcache and compression
+apache-htaccess | rewrites, redirects and access rules
+ssl-certificate-setup | issue, renew and debug certificates
+dns-changes-safely | plan DNS changes and lower risk
+docker-php-stack | a local PHP stack with Compose
+docker-image-slim | smaller, safer multi-stage images
+docker-debug-container | containers that exit, hang or cannot connect
+docker-production-compose | run Compose in production with care
+git-commit-cleanup | clear commits and safe history edits
+git-conflict-resolution | resolve conflicts without losing work
+git-recover-lost-work | reflog, stash and deleted branch recovery
+git-remove-secret-history | purge a secret from history properly
+git-bisect-regression | find the commit that broke something
+github-actions-php-ci | tests, matrix and caching for PHP
+github-actions-deploy | deploy over SSH with rollback
+github-release-notes | releases and changelogs from real changes
+zero-downtime-deploy | release folders, symlinks and rollback
+uptime-monitoring | checks and alerts that people trust
+backup-strategy | what to back up, how often and how to prove it
+# seo-performance | SEO and performance | Technical SEO, Core Web Vitals and measurement
+seo-technical-audit | crawl, index and rendering audit with priorities
+seo-indexing-problems | find why pages are not indexed
+seo-meta-titles | titles and descriptions that match intent
+seo-structured-data | JSON-LD that is valid and truthful
+seo-site-migration | change domain or URLs and keep traffic
+seo-redirect-map | build and test redirect maps
+seo-canonical-duplicates | duplicates, parameters and canonicals
+seo-robots-sitemaps | robots.txt and XML sitemaps
+seo-hreflang | language and country targeting
+seo-internal-linking | link structure and orphan pages
+seo-local-business | local pages and business profile
+seo-ecommerce-categories | category, filter and out-of-stock pages
+seo-content-brief | a brief built from search intent
+seo-content-refresh | update, merge or remove old pages
+seo-answer-engines | make content easy for answer engines to cite
+seo-traffic-drop | diagnose a ranking or traffic fall
+seo-search-console-analysis | turn Search Console data into actions
+performance-lcp-fix | speed up the largest element
+performance-inp-fix | make interactions respond quickly
+performance-cls-fix | stop layout shifts
+performance-image-optimization | formats, sizes and lazy loading
+performance-font-loading | fast fonts without jumps
+performance-third-party-scripts | control tags, chat widgets and pixels
+performance-budget | set and enforce limits in CI
+analytics-ga4-setup | events, conversions and data checks
+# quality | Testing and code quality | Debugging, tests, review and documentation
+debug-root-cause | a method for finding the real cause of a bug
+debug-production-only-bug | bugs that never happen locally
+test-plan-writing | decide what to test for a feature
+test-legacy-characterization | pin old behavior before changing it
+test-flaky-fix | find why tests fail at random
+test-playwright-e2e | browser tests that stay stable
+test-manual-qa-checklist | practical manual test before release
+test-load-testing | load tests with safe limits and real goals
+code-review-pull-request | useful review comments on any pull request
+code-refactor-safely | small steps, same behavior
+code-dead-code-removal | prove code is unused, then delete it
+code-project-onboarding | understand an unfamiliar codebase quickly
+docs-readme-writing | READMEs that help people start
+docs-architecture-decision | short decision records
+docs-developer-handover | hand a project to the next developer
+# pakistan | Pakistan and Urdu | Local payments, formats, language and delivery
+pakistan-cnic-validation | validate, format and protect CNIC numbers
+pakistan-mobile-numbers | normalize and check mobile numbers
+pakistan-iban-validation | check Pakistani IBANs correctly
+pakistan-tax-invoice | invoices with NTN, STRN and tax lines
+pakistan-address-forms | provinces, cities and address input
+pakistan-pkr-formatting | rupees with lakh and crore grouping and words
+pakistan-cod-order-verification | reduce fake cash on delivery orders
+pakistan-courier-integration | booking, tracking and settlement with couriers
+pakistan-jazzcash-easypaisa | wallet payment integration with callbacks checked
+pakistan-card-gateway-choice | choose a local payment gateway
+pakistan-raast-payments | bank transfer and QR payment handling
+pakistan-sms-otp | OTP by SMS with cost and abuse limits
+pakistan-whatsapp-orders | take orders on WhatsApp without losing them
+pakistan-prayer-time-schedule | schedules around prayer times and Ramadan
+pakistan-school-fee-vouchers | fee vouchers, fines and payment matching
+pakistan-hijri-dates | Hijri dates and moon sighting differences
+urdu-web-typography | Nastaliq fonts, line height and mixed text
+urdu-rtl-interface | complete right-to-left interface for Urdu
+urdu-roman-content | natural Roman Urdu for apps and stores
+urdu-text-search | search and sort Urdu text correctly
+# freelance | Freelance and client work | Scope, price, communicate and deliver
+freelance-project-scope | turn a vague request into a clear scope
+freelance-price-estimate | estimate work with ranges and assumptions
+freelance-proposal | proposals that answer the client's problem
+freelance-client-discovery | questions for the first call
+freelance-contract-checklist | terms to settle before work starts
+freelance-change-request | handle extra work without a fight
+freelance-status-update | short updates clients read
+freelance-late-payment | polite, firm payment follow-up
+freelance-bug-report-intake | turn client messages into fixable reports
+freelance-website-care-plan | monthly maintenance offer and routine
+freelance-site-handover | deliver access, training and documents
+freelance-case-study | honest case studies from finished work
+freelance-portfolio-review | improve a developer portfolio
+freelance-upwork-profile | profile and bids that fit the job
+freelance-invoice-writing | invoices that get paid without questions
