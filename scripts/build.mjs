@@ -30,7 +30,7 @@ const sentence = (text) => `${text[0].toUpperCase()}${text.slice(1)}`;
 
 for (const c of categories) {
   write(`plugins/${c.id}/.claude-plugin/plugin.json`, json({
-    name: c.id, version, description: `${c.summary}. ${c.skills.length} skills.`, author, homepage: `${repository}/blob/main/docs/${c.id}.md`, repository, license: 'MIT',
+    name: c.id, description: `${c.summary}. ${c.skills.length} skills.`, author, homepage: `${repository}/blob/main/docs/${c.id}.md`, repository, license: 'MIT',
   }));
   write(`docs/${c.id}.md`, `# ${c.title} skills for AI coding agents
 

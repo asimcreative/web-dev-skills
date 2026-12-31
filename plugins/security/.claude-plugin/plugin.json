@@ -1,6 +1,5 @@
 {
   "name": "security",
-  "version": "1.0.0",
   "description": "Defensive review and hardening of your own applications. 20 skills.",
   "author": {
     "name": "Muhammad Asim Saleem",
