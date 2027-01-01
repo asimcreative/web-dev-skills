@@ -6,6 +6,8 @@
 
 **[Search all 410 skills on the website](https://asimcreative.github.io/web-dev-skills/)**
 
+If these skills save you time, a ⭐ star on GitHub helps other people find them.
+
 [![The Web Dev Skills website, with a search box and skills listed by category](site/social.png)](https://asimcreative.github.io/web-dev-skills/)
 
 ## Install

@@ -83,6 +83,7 @@ ${ld({ '@type': 'BreadcrumbList', itemListElement: [['Web Dev Skills', BASE], [s
 <main id="content"><h1>${esc(s.title)}</h1><p class="lead">${esc(s.description)}</p>
 ${html}</main>
 <aside><div class="install">${cmd('Install this skill', `npx skills add asimcreative/web-dev-skills --skill ${s.name}`)}</div>
+<p><button type="button" class="copy-md" data-src="SKILL.md">Copy SKILL.md</button></p>
 <h2>Source</h2><ul><li><a href="${REPO}/tree/main/${source}">View on GitHub</a></li><li><a href="SKILL.md">Plain Markdown</a></li></ul>
 ${near.length ? `<h2>More ${esc(s.category.title)} skills</h2><ul>${near.map((n) => `<li><a href="../${n.name}/">${n.name}</a></li>`).join('')}</ul>` : ''}</aside></div>`,
   });

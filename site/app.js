@@ -41,6 +41,21 @@ for (const pre of document.querySelectorAll('.article main pre')) {
   });
 }
 
+const copyMd = document.querySelector('.copy-md');
+if (copyMd) {
+  const text = fetch(copyMd.dataset.src).then((r) => (r.ok ? r.text() : Promise.reject(new Error(r.statusText))));
+  text.catch(() => {});
+  copyMd.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(await text);
+      copyMd.textContent = 'Copied';
+    } catch {
+      copyMd.textContent = 'Copy failed: open Plain Markdown';
+    }
+    setTimeout(() => { copyMd.textContent = 'Copy SKILL.md'; }, 2000);
+  });
+}
+
 const input = document.querySelector('#q');
 if (input) {
   const groups = [...document.querySelectorAll('.group')].map((el) => ({
